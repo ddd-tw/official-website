@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img">
+  <rect width="760" height="470" fill="#fbf8f1"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">A pattern has five parts</text>
+  <text x="40" y="80" font-size="15" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">The anatomy Augustin laid out at the start</text>
+  <rect x="40" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="54" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Context</text>
+  <text x="54" y="176" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Where you are</text>
+  <rect x="178" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="192" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Problem</text>
+  <text x="192" y="176" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">What you need</text>
+  <text x="192" y="198" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">to solve</text>
+  <rect x="316" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="330" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Forces</text>
+  <text x="330" y="176" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">What pulls on</text>
+  <text x="330" y="198" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">the problem</text>
+  <rect x="454" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="468" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Solution</text>
+  <text x="468" y="176" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">What you do</text>
+  <rect x="592" y="110" width="128" height="150" rx="10" fill="#24417e" stroke="#24417e" stroke-width="1.5"/>
+  <text x="606" y="144" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Consequences</text>
+  <text x="606" y="176" font-size="14" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">The trade-off</text>
+  <text x="606" y="198" font-size="14" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">it always brings</text>
+  <rect x="40" y="290" width="680" height="150" rx="10" fill="#dce4f0" stroke="#dce4f0" stroke-width="1.5"/>
+  <text x="64" y="326" font-size="16" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Example: feeding material down a factory line</text>
+  <text x="64" y="360" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">A roller track and gravity will do the job.</text>
+  <text x="64" y="388" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">AI may hand you a robotic arm costing millions: the goal is met, the price is absurd.</text>
+  <text x="64" y="416" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">There is no cure-all, only whether this price is worth it in this context, under these forces.</text>
+</svg>

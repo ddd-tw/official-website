@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img">
+  <rect width="760" height="470" fill="#fbf8f1"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">一個 pattern 由五個部分組成</text>
+  <text x="40" y="80" font-size="15" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Augustin 在開場攤開的結構</text>
+  <rect x="40" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="54" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Context</text>
+  <text x="54" y="172" font-size="20" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">情境</text>
+  <text x="54" y="206" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">你身處的環境</text>
+  <rect x="178" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="192" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Problem</text>
+  <text x="192" y="172" font-size="20" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">問題</text>
+  <text x="192" y="206" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">你要解決的事</text>
+  <rect x="316" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="330" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Forces</text>
+  <text x="330" y="172" font-size="20" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">力量</text>
+  <text x="330" y="206" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">拉扯這個問題</text>
+  <text x="330" y="228" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">的各種影響</text>
+  <rect x="454" y="110" width="128" height="150" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="468" y="144" font-size="15" font-weight="700" fill="#24417e" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Solution</text>
+  <text x="468" y="172" font-size="20" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">解法</text>
+  <text x="468" y="206" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">你的做法</text>
+  <rect x="592" y="110" width="128" height="150" rx="10" fill="#24417e" stroke="#24417e" stroke-width="1.5"/>
+  <text x="606" y="144" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Consequences</text>
+  <text x="606" y="172" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">代價</text>
+  <text x="606" y="206" font-size="14" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">解法一定會</text>
+  <text x="606" y="228" font-size="14" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">帶來的 trade-off</text>
+  <rect x="40" y="290" width="680" height="150" rx="10" fill="#dce4f0" stroke="#dce4f0" stroke-width="1.5"/>
+  <text x="64" y="326" font-size="16" font-weight="700" fill="#24417e" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">例子：工廠下料</text>
+  <text x="64" y="360" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">一條滾軸軌道，讓材料靠重力滾下去，就解決了。</text>
+  <text x="64" y="388" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">AI 可能給你一支兩三百萬的機械手臂：目的達成了，代價完全不合理。</text>
+  <text x="64" y="416" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">沒有萬能解，只有在這個情境、這些力量之下，值不值得付這個代價。</text>
+</svg>
