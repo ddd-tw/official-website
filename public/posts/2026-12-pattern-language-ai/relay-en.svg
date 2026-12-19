@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img">
+  <rect width="760" height="900" fill="#fbf8f1"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Every fix brings the next problem</text>
+  <text x="40" y="80" font-size="15" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">The relay at the heart of the DDD Taiwan × DevOps Taiwan talk, 2026-12-18</text>
+  <rect x="40" y="110" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="60" y="140" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">01</text>
+  <text x="340" y="140" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Augustin</text>
+  <text x="60" y="172" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Just ask the AI</text>
+  <text x="60" y="206" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="104" y="206" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Instant, visible output</text>
+  <text x="60" y="236" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="104" y="236" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Looks right, over-invests</text>
+  <rect x="400" y="110" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="420" y="140" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">02</text>
+  <text x="700" y="140" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Kim</text>
+  <text x="420" y="172" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Prompt Engineering</text>
+  <text x="420" y="206" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="464" y="206" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Spell out expectations</text>
+  <text x="420" y="236" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="464" y="236" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Type it every time</text>
+  <rect x="400" y="300" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="420" y="330" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">03</text>
+  <text x="700" y="330" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Arthur · Captain</text>
+  <text x="420" y="362" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Context Engineering</text>
+  <text x="420" y="396" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="464" y="396" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Say less, get more done</text>
+  <text x="420" y="426" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="464" y="426" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Stale docs pollute context</text>
+  <rect x="40" y="300" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="60" y="330" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">04</text>
+  <text x="340" y="330" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Augustin</text>
+  <text x="60" y="362" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Bounded Delegation</text>
+  <text x="60" y="396" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="104" y="396" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Limit scope, small PRs</text>
+  <text x="60" y="426" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="104" y="426" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Too wide or too narrow</text>
+  <rect x="40" y="490" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="60" y="520" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">05</text>
+  <text x="340" y="520" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Kim · Arthur</text>
+  <text x="60" y="552" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Harness Engineering</text>
+  <text x="60" y="586" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="104" y="586" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Tests steer the agent</text>
+  <text x="60" y="616" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="104" y="616" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">4× test code; new model breaks</text>
+  <rect x="400" y="490" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="420" y="520" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">06</text>
+  <text x="700" y="520" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Augustin</text>
+  <text x="420" y="552" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Risk models</text>
+  <text x="420" y="586" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="464" y="586" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Test where it matters</text>
+  <text x="420" y="616" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="464" y="616" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Needs objective metrics</text>
+  <rect x="400" y="680" width="320" height="150" rx="10" fill="#ffffff" stroke="#e0dacb" stroke-width="1.5"/>
+  <text x="420" y="710" font-size="13" font-weight="700" fill="#8a8272" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">07</text>
+  <text x="700" y="710" font-size="13" font-weight="400" fill="#8a8272" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Kim · Arthur</text>
+  <text x="420" y="742" font-size="19" font-weight="700" fill="#24417e" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Ontology &amp; exec. specs</text>
+  <text x="420" y="776" font-size="13" font-weight="700" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Fix</text>
+  <text x="464" y="776" font-size="15" font-weight="400" fill="#1b2233" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">A neutral reference</text>
+  <text x="420" y="806" font-size="13" font-weight="700" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Cost</text>
+  <text x="464" y="806" font-size="15" font-weight="400" fill="#c34a33" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Multiple truths, endless upkeep</text>
+  <rect x="40" y="680" width="320" height="150" rx="10" fill="#24417e" stroke="#24417e" stroke-width="1.5"/>
+  <text x="60" y="710" font-size="13" font-weight="700" fill="#dce4f0" text-anchor="start" font-family="'JetBrains Mono',Menlo,monospace">08</text>
+  <text x="340" y="710" font-size="13" font-weight="400" fill="#dce4f0" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Captain · Arthur · Kim</text>
+  <text x="60" y="742" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Externalize · shift left</text>
+  <text x="60" y="776" font-size="15" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Everyone standardizes;</text>
+  <text x="60" y="802" font-size="15" font-weight="400" fill="#ffffff" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">full function from day one</text>
+  <defs><marker id="m42350002" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M360,185 L392,185" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m42350002)"/>
+  <defs><marker id="m88762484" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M560,260 L560,292" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m88762484)"/>
+  <defs><marker id="m17491623" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M400,375 L368,375" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m17491623)"/>
+  <defs><marker id="m93516688" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M200,450 L200,482" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m93516688)"/>
+  <defs><marker id="m99319046" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M360,565 L392,565" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m99319046)"/>
+  <defs><marker id="m69804293" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M560,640 L560,672" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m69804293)"/>
+  <defs><marker id="m88995478" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M400,755 L368,755" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m88995478)"/>
+  <text x="40" y="872" font-size="14" font-weight="400" fill="#444b58" text-anchor="start" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">Augustin: these patterns don't form a straight line. They pull on and correct each other.</text>
+</svg>

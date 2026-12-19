@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" role="img">
+  <rect width="760" height="600" fill="#fbf8f1"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1b2233" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Pattern 之間是往返的關係，不是一條直線</text>
+  <text x="40" y="80" font-size="15" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Augustin 的收尾：以 AI coding 為例</text>
+  <rect x="280.0" y="122.0" width="200" height="56" rx="10" fill="#24417e" stroke="#24417e" stroke-width="1.5"/>
+  <text x="380" y="156" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">需求</text>
+  <rect x="510.0" y="252.0" width="200" height="56" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="610" y="286" font-size="17" font-weight="700" fill="#24417e" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Context</text>
+  <rect x="460.0" y="442.0" width="200" height="56" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="560" y="476" font-size="17" font-weight="700" fill="#24417e" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Bounded Delegation</text>
+  <rect x="100.0" y="442.0" width="200" height="56" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="200" y="476" font-size="17" font-weight="700" fill="#24417e" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">Incremental PR</text>
+  <rect x="50.0" y="252.0" width="200" height="56" rx="10" fill="#ffffff" stroke="#24417e" stroke-width="1.5"/>
+  <text x="150" y="286" font-size="17" font-weight="700" fill="#24417e" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">架構規範</text>
+  <defs><marker id="m46592960" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444b58"/></marker></defs>
+  <path d="M440,178 L560,252" fill="none" stroke="#444b58" stroke-width="2" marker-end="url(#m46592960)"/>
+  <text x="470" y="240" font-size="13" font-weight="400" fill="#444b58" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">影響 context 大小</text>
+  <defs><marker id="m97706411" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444b58"/></marker></defs>
+  <path d="M610,308 L580,442" fill="none" stroke="#444b58" stroke-width="2" marker-end="url(#m97706411)"/>
+  <text x="585" y="380" font-size="13" font-weight="400" fill="#444b58" text-anchor="end" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">決定委派範圍</text>
+  <defs><marker id="m25894393" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444b58"/></marker></defs>
+  <path d="M460,470 L300,470" fill="none" stroke="#444b58" stroke-width="2" marker-end="url(#m25894393)"/>
+  <text x="380" y="458" font-size="13" font-weight="400" fill="#444b58" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">決定 PR 能切多小</text>
+  <defs><marker id="m79162602" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444b58"/></marker></defs>
+  <path d="M175,442 L150,308" fill="none" stroke="#444b58" stroke-width="2" marker-end="url(#m79162602)"/>
+  <text x="172" y="380" font-size="13" font-weight="400" fill="#444b58" text-anchor="start" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">切太小可能不符合</text>
+  <defs><marker id="m45168279" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c34a33"/></marker></defs>
+  <path d="M200,252 L320,178" fill="none" stroke="#c34a33" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m45168279)"/>
+  <text x="290" y="240" font-size="13" font-weight="400" fill="#c34a33" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">回頭修正 context</text>
+  <text x="380" y="570" font-size="14" font-weight="400" fill="#444b58" text-anchor="middle" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">把這張網寫進團隊的 CONTEXT.md，它就成了你們自己做事的方法。</text>
+</svg>
