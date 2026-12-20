@@ -184,7 +184,7 @@ Augustin's proposal was more concrete: get together, find patterns, take them ho
 <div class="post-shorts">
   <a href="https://www.youtube.com/shorts/4QRpq1JS-cg"><img src="/posts/2026-12-pattern-language-ai/short-cobol.jpg" alt="" loading="lazy" /><span>Translate COBOL straight into Java? That's not code for humans</span></a>
   <a href="https://www.youtube.com/shorts/n7XGKe0mzN0"><img src="/posts/2026-12-pattern-language-ai/short-skill.jpg" alt="" loading="lazy" /><span>Business teams are writing AI skills. Who still files a ticket?</span></a>
-  <a href="https://www.youtube.com/shorts/7tvk59atcSs"><img src="/posts/2026-12-pattern-language-ai/short-regression.jpg" alt="" loading="lazy" /><span>Swap the model and every test fails? Regression testing in the AI era</span></a>
+  <a href="https://www.youtube.com/shorts/DWrV57ihNw4"><img src="/posts/2026-12-pattern-language-ai/short-regression.jpg" alt="" loading="lazy" /><span>Swap the model and every test fails? Regression testing in the AI era</span></a>
   <a href="https://www.youtube.com/shorts/irRgiKI-efA"><img src="/posts/2026-12-pattern-language-ai/short-shift-left.jpg" alt="" loading="lazy" /><span>The art of shifting left</span></a>
   <a href="https://www.youtube.com/shorts/J1yzhW2a4LA"><img src="/posts/2026-12-pattern-language-ai/short-ordered.jpg" alt="" loading="lazy" /><span>Ordered flexibility: how can 1+1 still equal 2?</span></a>
 </div>
