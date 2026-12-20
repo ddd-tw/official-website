@@ -1,5 +1,5 @@
 ---
-title: "When Pattern Language Meets AI Agents: Notes from the DDD Taiwan × DevOps Taiwan Year-End Talk"
+title: "When Pattern Language Meets AI Agents"
 description: A write-up of the DDD Taiwan × DevOps Taiwan year-end livestream. We went from prompts to shifting left, each fix led to the next problem, and looking back the fixes added up to a pattern language. The full replay and five Shorts are at the end.
 pubDate: 2026-12-20
 lang: en
@@ -9,7 +9,7 @@ tags: [pattern-language, ai-agent, devops, harness-engineering, modernization]
 
 <figure class="post-figure">
   <img src="/posts/2026-12-pattern-language-ai/hero.jpg" alt="The four panelists laughing at once on the video call: Augustin Lu top left, Kim Kao top right holding up a drink bottle, Captain bottom left, Arthur Chang bottom right" loading="eager" />
-  <figcaption>1:25:18 — I grabbed the bottle on the table to show how "different people look at the same thing at different times." It got a laugh.</figcaption>
+  <figcaption>At 1:25:18, I grabbed the bottle on the table to show how "different people look at the same thing at different times." It got a laugh.</figcaption>
 </figure>
 
 On the evening of December 18, DDD Taiwan and DevOps Taiwan got together for a rare year-end livestream. The screen was split into four tiles, with Arthur and me squeezed into the one labeled "DDDesign Taiwan." The topic was Pattern Language; what we actually talked about was what each of us had run into after a year of working with AI agents.
@@ -41,11 +41,11 @@ These are my notes as the host. The full replay and five Shorts are at the end, 
   </div>
 </div>
 
-## First, what is a pattern?
+## What a pattern is
 
 Augustin opened by laying out the anatomy of a pattern: the context you are in, the problem you face, the forces pulling on that problem, your solution, and the price that solution always carries.
 
-![The five parts of a pattern — context, problem, forces, solution, consequences — illustrated with AI proposing a robotic arm](/posts/2026-12-pattern-language-ai/anatomy-en.svg)
+![The five parts of a pattern (context, problem, forces, solution, consequences), illustrated with AI proposing a robotic arm](/posts/2026-12-pattern-language-ai/anatomy-en.svg)
 
 His example came from a factory. To move material down the line, a roller track and gravity will do. AI might hand you a robotic arm that costs two or three million. Does it achieve the goal? Yes. Does it make sense? Not at all.
 
@@ -55,19 +55,19 @@ His example came from a factory. To move material down the line, a roller track 
 
 When prototypes cost nothing, it's easy to mistake what you can see for the answer, and over-invest very early. His conclusion: you can't avoid AI, but use just enough of it.
 
-## A relay: every fix brings the next problem
+## Every fix brings the next problem
 
 I proposed a game. We'd walk through the evolution of AI coding in order, each person taking one pattern and naming what it gave us and what it cost. Looking back, the pieces lined up into a single chain.
 
 ![Eight patterns in a relay: just asking AI, prompts, context, bounded delegation, harness, risk models, ontology, and finally knowledge externalization and shifting left](/posts/2026-12-pattern-language-ai/relay-en.svg)
 
-### Prompts: you have to type it every time
+### You retype prompts every time
 
 My first coding agent was my own company's product, Amazon Q Developer. I once asked it for the DDD Coffee Shop example, and what came back was identical to the code Arthur and I wrote for DDD Taiwan's first annual conference and open-sourced on GitHub, reference link included. That's when I realized that tossing it a one-liner wouldn't necessarily get me what I had in mind.
 
 So everyone started writing prompts and spelling out expectations. It helped, and the price was typing it all again every time. [▶ 18:25](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=1105s)
 
-### Context: say less, get more done
+### Context lets the agent build its own picture
 
 Arthur took the second leg. Context engineering lets the agent assemble its own picture from your code, your docs and its memory, and ask you when that's not enough. He compared it to the first person who commits a project's skeleton to the repo: hard work up front, but everyone after them, using whatever coding agent, benefits.
 
@@ -79,9 +79,9 @@ The price is contamination. If the docs aren't updated, the agent acts on old or
 
 Captain added a sharp point: most AI tips going around are solo-practitioner tips. One person's context and a team's context are different things, and the tricks often stop working once you bring them to a team. [▶ 26:18](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=1578s) From the data world, he recognized the old data-governance problem: department A and department B use the same word with different definitions and versions, and keeping that shared dictionary up to date by hand is "painful enough that you just don't want to."
 
-### Bounded delegation: too wide and you lose control, too narrow and you miss the design
+### Bounded delegation sets the scope
 
-Augustin then talked about the boundaries of delegation, giving it an off-the-cuff name: bounded delegation. At a DORA talk in Tokyo this year he heard the principle for automating at high throughput: automate the low-risk work, keep humans on the high-risk work. Teams with heavily automated review ended up with more PRs, because they deliberately keep each change small.
+Augustin then talked about the boundaries of delegation, giving it an off-the-cuff name: bounded delegation. At a DORA (DevOps Research and Assessment) talk in Tokyo this year he heard the principle for automating at high throughput: automate the low-risk work, keep humans on the high-risk work. Teams with heavily automated review ended up with more PRs, because they deliberately keep each change small.
 
 Small has a price too. Draw the boundary wide and you can't keep track of what the agent changed; squeeze it tight and cross-component design falls through the cracks. His answer came back to people:
 
@@ -89,7 +89,7 @@ Small has a price too. Draw the boundary wide and you can't keep track of what t
 >
 > — Augustin Lu, [▶ 34:20](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=2060s)
 
-### Harness: four times more test code than production code
+### Harness and four times the test code
 
 This leg was my own story. Once PRs multiplied, the next question was who reviews them, and in the end everyone approved with their eyes closed, me included. So I had the agent write tests: unit, integration, end-to-end, plus a fourth layer of architecture tests using ArchUnit to check that the generated Java followed our design rules.
 
@@ -105,7 +105,7 @@ The old engineering "sixth sense," he said, has shifted to choosing model famili
 
 Captain picked it up from there. Every model version means adjusting the harness, so continuous improvement moved from the bottom of the backlog to the first thing you do every morning. He has also been deleting skills he was once proud of, because none of them are needed anymore.
 
-### Risk models: spend your tests where they matter
+### Using risk models to pick tests
 
 I made the problem concrete. Five days ago, Model A with Harness A gave great results. Today you switch to A', keep the same harness, and everything that used to be right is wrong. A friend's online service went through exactly this: fine two days ago, and two days later the complaint calls wouldn't stop. [▶ 47:59](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=2879s)
 
@@ -115,11 +115,11 @@ Augustin's answer was risk. You can't run everything; even before AI, he knew co
 >
 > — Augustin Lu, [▶ 56:03](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=3363s)
 
-He added a very practical rule: when an agent writes tests, give it at least a fresh session. If the same session writes the code and the tests, it's the coach playing on the team. Its goal becomes passing, not quality, and the easiest way to pass is to delete the assertion.
+He added a practical rule: when an agent writes tests, give it at least a fresh session. If the same session writes the code and the tests, it's the coach playing on the team. Its goal becomes making the tests pass, and the easiest way to do that is to delete the assertion.
 
-### Ontology: a neutral reference
+### Ontology as a neutral reference
 
-AI wrote the code, AI wrote the tests, and no human can tell whether either is right. It feels like you need a bible, something that stands on its own and proves itself. That's how my COBOL-to-Java project led me to ontology.
+AI wrote the code, AI wrote the tests, and no human can tell whether either is right. It feels like you need a bible, something that stands on its own and proves itself. That's how my COBOL-to-Java project led me to ontology (a formal model of the concepts in a domain and how they relate).
 
 COBOL and Java aren't equivalent. Translate line by line and you get Java full of file handles and byte offsets that nobody wants to read. My approach is to first translate the old program's logic into natural language, then write it as an executable spec using Gherkin and Example Mapping, and only then generate Java. The LLM gets to name concepts and fill gaps; rules like "a transfer must be greater than zero and can't exceed the balance" have to be locked down. [▶ 1:03:21](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=3801s)
 
@@ -127,7 +127,7 @@ But I couldn't finish. Within one financial group, the bank says a customer is s
 
 Arthur answered from the client side. Business units expect AI to work almost like faith: feed in the financial statements and insight comes out. Then the numbers never reconcile, because there's tacit knowledge nobody wrote down. What they ended up doing was using the banking reference architecture BIAN as a classifier: carve the data into domains such as KYC, lending and payments first, then let agents organize it into a knowledge graph, and have humans inspect the graph to validate the classification. [▶ 1:10:01](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=4201s)
 
-### Externalizing knowledge and shifting left: everyone's turn
+### Externalizing knowledge and shifting left
 
 Captain connected this to an old story:
 
@@ -135,15 +135,15 @@ Captain connected this to an old story:
 >
 > — Captain, [▶ 1:17:47](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=4667s)
 
-Where are the boundaries? What counts as success or failure? Who has a private playbook in their head for deploying to production? If nobody says it out loud, you can't automate it. AI replays this story, except that this time it's not just engineers but everyone who thinks for a living. We used to joke about digging the knowledge out of someone's head for a handover document before they left. Now you have to hand it over, and it has to become a system that keeps working.
+Where are the boundaries? What counts as success or failure? Who has a private playbook in their head for deploying to production? If nobody says it out loud, you can't automate it. AI replays this story, except that this time everyone who thinks for a living has to go through it, engineers included. We used to joke about digging the knowledge out of someone's head for a handover document before they left. Now you have to hand it over, and it has to become a system that keeps working.
 
 Augustin advised managing expectations first, especially in domains without an industry common model to lean on. He also floated a bolder idea: let engineering own the 80 or 90 percent that won't change, and hand the rest to the people who actually know the domain, with simple tools they can evolve themselves, instead of filing service requests with IT every day.
 
-I gave this phenomenon a name: the art of shifting left. Wherever you get stuck, move earlier. AIDLC brought every kind of shift-left out at once, but what I want to stress is not just bringing the business in early. It's the full function, every role, from day one, which has always been what the DDD community stands for. If moving from SDLC to AIDLC hurts, you were faking it before. [▶ 1:23:43](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=5023s)
+I gave this phenomenon a name: the art of shifting left. Wherever you get stuck, move earlier. AIDLC (the AI-driven development lifecycle) brought every kind of shift-left out at once. What I want to stress is the full function: every role, the business included, involved from day one. That has always been what the DDD community stands for. If moving from SDLC to AIDLC hurts, you were faking it before. [▶ 1:23:43](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=5023s)
 
 Arthur observed that business units now share skills instead of prompts, even passing around Excel files that AI scripted for them. He sees it as a spectrum: at the low-code end, people who know the domain handle their own repetitive work; at the pro-code end, engineers build the company's foundation. Captain thought that's what a "software factory" should really be doing.
 
-## Not a straight line
+## Patterns affect each other
 
 I asked Augustin to wrap up. He pointed out that the way we'd told every story that night was itself a textbook pattern: what unit, what problem, what impact, what solution, what it looks like. And the heart of a pattern language is the relationships between patterns.
 
@@ -165,7 +165,7 @@ Captain called it the best of times and the worst of times. When automation was 
 
 Arthur said technology and business can no longer be separated. With things moving this fast, business units can turn their own ideas into tools and share them on the spot. How we work, and how we're organized, will be reworked along with it.
 
-Augustin said that underneath all the new terms are very basic engineering principles.
+Augustin said that underneath all the new terms are basic engineering principles.
 
 > "The point is: when you delegate something to someone else, have you thought about what you're keeping for yourself?"
 >
@@ -195,8 +195,8 @@ Augustin's proposal was more concrete: get together, find patterns, take them ho
 
 A few threads from the talk deserved more room, so I wrote three follow-ups on my own site:
 
-- [A Year of Turning COBOL into Java: How Harness Engineering Led Me to Ontology](https://kimkao.dev/writing/cobol-to-java-harness-to-ontology/)
-- [The Art of Shifting Left: If AIDLC Hurts, You Were Faking It Before](https://kimkao.dev/writing/the-art-of-shifting-left/)
-- [Ordered Flexibility: Steering Something We Can't Quite Steer](https://kimkao.dev/writing/ordered-flexibility/)
+- [A Year of Turning COBOL into Java](https://kimkao.dev/writing/cobol-to-java-harness-to-ontology/)
+- [The Art of Shifting Left](https://kimkao.dev/writing/the-art-of-shifting-left/)
+- [Ordered Flexibility](https://kimkao.dev/writing/ordered-flexibility/)
 
 Thanks to Augustin, Arthur and Captain for spending a Friday night with us, and to everyone online who stayed until half past nine.

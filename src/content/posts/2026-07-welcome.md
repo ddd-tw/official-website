@@ -1,6 +1,6 @@
 ---
-title: 新官網上線 — 內容發布流程說明
-description: 新官網以 Markdown 管理內容，發文即開 PR，merge 即上線。
+title: 新官網上線與發文流程
+description: 新官網用 Markdown 管理內容。發文要開 PR，merge 到 main 後會自動上線。
 pubDate: 2026-07-20
 lang: zh
 author: DDD Taiwan

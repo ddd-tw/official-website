@@ -1,6 +1,6 @@
 ---
-title: The New Website Is Live — How Content Publishing Works
-description: The new site manages content as Markdown — publishing means opening a PR, and merging means going live.
+title: The New Website and How to Publish
+description: The new site keeps its content in Markdown. To publish, open a PR; once it is merged to main, the site updates automatically.
 pubDate: 2026-07-20
 lang: en
 author: DDD Taiwan

@@ -1,5 +1,5 @@
 ---
-title: 當 Pattern Language 遇上 AI Agent：DDD Taiwan × DevOps Taiwan 年末對談整理
+title: "當 Pattern Language 遇上 AI Agent"
 description: DDD Taiwan 和 DevOps Taiwan 年末直播的文字整理。從 Prompt 聊到左移，每個解法都帶出下一個問題，回頭看就串成了一套 Pattern Language。文末附完整回放和五支 Shorts。
 pubDate: 2026-12-20
 lang: zh
@@ -41,7 +41,7 @@ tags: [Pattern Language, AI Agent, DevOps, Harness Engineering, 系統現代化]
   </div>
 </div>
 
-## 先講清楚：Pattern 是什麼
+## Pattern 是什麼
 
 Augustin 一開場就把 pattern 的結構攤開：你身處什麼環境、遇到什麼問題、有哪些力量在拉扯這個問題、你的解法是什麼，以及這個解法一定會付出的代價。
 
@@ -55,19 +55,19 @@ Augustin 一開場就把 pattern 的結構攤開：你身處什麼環境、遇�
 
 AI 讓原型隨手可得，人很容易把「看得到的東西」當成答案，結果在很早期就過度投資。他的結論是：AI 不可能不用，但做到剛好就好。
 
-## 接力：每個解法都會帶來下一個問題
+## 每個解法都帶出下一個問題
 
 接下來我提了一個玩法：大家按 AI coding 的演進順序接力，每個人講一個 pattern，以及它帶來的好處和代價。聊完回頭看，剛好串成一條線。
 
 ![八個接力的 pattern：從直接叫 AI 做、Prompt、Context、Bounded Delegation、Harness、風險模型、Ontology，到知識外顯與左移](/posts/2026-12-pattern-language-ai/relay-zh.svg)
 
-### Prompt：每次都要打
+### Prompt 每次都要重打
 
 我第一個用的 coding agent 是我們公司的 Amazon Q Developer。有一次請它寫 DDD 的 Coffee Shop 範例，產出來的程式碼跟我和國昭當年為 DDD Taiwan 第一屆年會寫、開源在 GitHub 上的那份一模一樣，旁邊還附了 reference link。那一刻我就知道，隨便丟一句話叫它做，它不見得照你想的做。
 
 於是大家開始寫 prompt，把期待講清楚。問題解決了一部分，代價是每次都要打一遍。[▶ 18:25](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=1105s)
 
-### Context：說得更少，做得更多
+### Context 讓 agent 自己組脈絡
 
 國昭接第二棒。Context engineering 讓 agent 從程式碼、文件、過去的記憶裡自己組出脈絡，不夠的時候再回頭問你。他形容這像早年第一個把專案骨架 commit 進 repo 的人：前期很辛苦，但之後每個人、不管用哪個 coding agent，都吃得到好處。
 
@@ -79,9 +79,9 @@ AI 讓原型隨手可得，人很容易把「看得到的東西」當成答案�
 
 艦長補了一刀：現在流傳的 AI 技巧大多是「個體戶」的技巧。一個人的 context 和一群人的 context 是兩回事，搬到團隊裡往往就不 work 了。[▶ 26:18](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=1578s) 他從資料圈的角度看，這正是資料治理的老問題：A 部門和 B 部門講同一個詞，定義和版本都對不起來，靠人維護那份字典「痛苦到不想做」。
 
-### Bounded Delegation：太寬管不住，太細漏設計
+### Bounded Delegation 限定委派範圍
 
-Augustin 接著談委派的邊界，他隨口取了個名字叫 bounded delegation。今年他在東京聽 DORA 的分享，講到產量變高就得自動化，而自動化的原則很簡單：低風險的自動化，高風險的人來看。結果高度自動化 review 的團隊，PR 數量反而更多，因為他們刻意把每次改動切小。
+Augustin 接著談委派的邊界，他隨口取了個名字叫 bounded delegation。今年他在東京聽 DORA（DevOps Research and Assessment）的分享，講到產量變高就得自動化，而自動化的原則很簡單：低風險的自動化，高風險的人來看。結果高度自動化 review 的團隊，PR 數量反而更多，因為他們刻意把每次改動切小。
 
 但切小也有代價。範圍拉太開，agent 改了什麼你管不著；壓太小，跨元件的設計又會漏掉。他的答案還是回到人：
 
@@ -89,7 +89,7 @@ Augustin 接著談委派的邊界，他隨口取了個名字叫 bounded delegati
 >
 > — Augustin Lu，[▶ 34:20](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=2060s)
 
-### Harness：測試碼是正式碼的四倍
+### Harness 與四倍的測試碼
 
 這一棒是我自己的故事。PR 變多之後，下一個問題是誰來 review，到最後大家都是閉著眼睛按，我也是。所以我開始叫 agent 寫測試，除了單元、整合、端到端，還加了一層架構測試，用 ArchUnit 檢查轉出來的 Java 有沒有照設計規範走。
 
@@ -105,7 +105,7 @@ Augustin 接著談委派的邊界，他隨口取了個名字叫 bounded delegati
 
 艦長接著說，模型換一版，harness 就得跟著改，於是持續改善從 backlog 最底下那一格，變成每天開工前的第一件事。他也開始把以前得意的 skill 一個一個砍掉，因為現在都用不到了。
 
-### 風險模型：把測試花在刀口上
+### 用風險模型挑測試
 
 我把問題講得更具體：五天前用 Model A 配 Harness A，結果很好；今天換成 A'，harness 不變，以前對的全錯了。我有朋友的線上服務就是這樣，兩天前還好好的，兩天後客訴電話接不完。[▶ 47:59](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=2879s)
 
@@ -115,11 +115,11 @@ Augustin 的回答是風險。測試不可能全跑，AI 出現以前就有公�
 >
 > — Augustin Lu，[▶ 56:03](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=3363s)
 
-他還提醒一件很實際的事：叫 agent 寫測試，至少開一個新的 session。寫程式和寫測試的如果是同一個 session，就像教練兼選手，它的目標會變成讓測試 pass，而不是品質，最簡單的做法就是把 assertion 拿掉。
+他還提醒一件很實際的事：叫 agent 寫測試，至少開一個新的 session。寫程式和寫測試的如果是同一個 session，就像教練兼選手，它的目標就會變成讓測試 pass，最簡單的做法就是把 assertion 拿掉。
 
-### Ontology：一個中立的 reference
+### Ontology 當作中立的參考
 
-程式是 AI 寫的，測試也是 AI 寫的，寫對寫錯人都不知道。好像需要一本「聖經」，放在那裡就能自證其說。我在 COBOL 轉 Java 的專案裡，就是這樣一路摸到 ontology。
+程式是 AI 寫的，測試也是 AI 寫的，寫對寫錯人都不知道。好像需要一本「聖經」，放在那裡就能自證其說。我在 COBOL 轉 Java 的專案裡，就是這樣一路摸到 ontology（把領域裡的概念和概念之間的關係正式定義下來的模型）。
 
 COBOL 跟 Java 不等價。硬要直譯，產出的 Java 會是一堆開檔、抓第幾個位元組的程式碼，沒有人想看。我的做法是先把舊程式的邏輯翻成自然語言，再用 Gherkin 和 Example Mapping 寫成可執行的規格，最後才轉成 Java。能讓 LLM 發揮的只有概念命名和補全；轉帳金額要大於零、不能超過餘額這種規則，必須鎖死。[▶ 1:03:21](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=3801s)
 
@@ -127,7 +127,7 @@ COBOL 跟 Java 不等價。硬要直譯，產出的 Java 會是一堆開檔、�
 
 國昭從甲方的經驗接話。業務單位對 AI 的期待幾乎是信仰，以為丟財報進去就有 insight，結果數字怎麼算都對不上，因為裡面藏著沒寫下來的隱性知識。他們後來的做法是拿銀行業的參考架構 BIAN 當分類器，先把資料按 KYC、授信、支付這些領域切好，再讓 agent 整理成 knowledge graph，人去看圖驗證分類對不對。[▶ 1:10:01](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=4201s)
 
-### 知識外顯與左移：這次輪到所有人
+### 知識外顯與左移
 
 艦長把這件事拉回一個老故事：
 
@@ -135,15 +135,15 @@ COBOL 跟 Java 不等價。硬要直譯，產出的 Java 會是一堆開檔、�
 >
 > — 艦長，[▶ 1:17:47](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=4667s)
 
-邊界在哪、成功和失敗怎麼定義、誰腦袋裡藏著一份部署正式環境的獨門 playbook，這些不講出來就沒辦法自動化。AI 讓這個故事重演一次，差別是這次不只工程師，所有動腦的人都得跑一遍。以前員工離職前，大家笑說要把他腦袋裡的東西挖出來寫交接文件；現在是一定要交出來，變成一個能持續運作的系統。
+邊界在哪、成功和失敗怎麼定義、誰腦袋裡藏著一份部署正式環境的獨門 playbook，這些不講出來就沒辦法自動化。AI 讓這個故事重演一次，差別是這次除了工程師，所有動腦的人都得跑一遍。以前員工離職前，大家笑說要把他腦袋裡的東西挖出來寫交接文件；現在是一定要交出來，變成一個能持續運作的系統。
 
 Augustin 則提醒先控制期望，尤其是沒有產業共識模型可以依附的領域。他也提出一個比較激進的想法：工程團隊負責把 80%、90% 不會變的部分做好，剩下的交給公司裡真正懂 domain 的人用簡單的工具自己演化，不要每天開 SR 等 IT。
 
-我把這個現象叫做「左移的藝術」：哪裡不行，就往前跑。AIDLC 時代各種左移全部出現，但我想強調的不只是業務單位提早進來，而是 full function 從第一天就一起進來，這本來就是 DDD 社群的宗旨。從 SDLC 走到 AIDLC 覺得困難，代表你之前在打假球。[▶ 1:23:43](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=5023s)
+我把這個現象叫做「左移的藝術」：哪裡不行，就往前跑。到了 AIDLC（AI 驅動的開發生命週期），各種左移全部出現。我想強調的是 full function，所有職能的人從第一天就一起進來，業務單位也在裡面，這本來就是 DDD 社群的宗旨。從 SDLC 走到 AIDLC 覺得困難，代表你之前在打假球。[▶ 1:23:43](https://www.youtube.com/watch?v=1JJ7Vgasv2E&t=5023s)
 
 國昭接著觀察到，業務單位分享的東西已經從 prompt 變成 skill，甚至把 AI 寫好的 Excel 當腳本傳來傳去。他把這看成一條光譜：low-code 那端讓懂 domain 的人自己處理重複的工作，pro-code 這端由工程師把企業的底座做好。艦長覺得這才是「軟體工廠」真正該做的事。
 
-## 不是一條直線
+## Pattern 之間會互相牽動
 
 最後請 Augustin 收尾。他說我們整晚的敘事方式，本身就是標準的 pattern：什麼單位、遇到什麼問題、有哪些影響、提出什麼解法、長什麼樣子。而 pattern language 的重點在 pattern 之間的關係。
 
@@ -193,8 +193,8 @@ Augustin 的提議更具體：大家聚起來一起找 pattern，各自帶回去
 
 對談裡有幾段我想講得更完整，另外寫成三篇放在我的個人網站：
 
-- [把 COBOL 翻成 Java 的那一年：我怎麼從 Harness 走到 Ontology](https://kimkao.dev/zh/writing/cobol-to-java-harness-to-ontology/)
-- [左移的藝術：AIDLC 卡關，代表你之前在打假球](https://kimkao.dev/zh/writing/the-art-of-shifting-left/)
-- [有序的彈性：駕馭一個不太能駕馭的東西](https://kimkao.dev/zh/writing/ordered-flexibility/)
+- [把 COBOL 翻成 Java 的那一年](https://kimkao.dev/zh/writing/cobol-to-java-harness-to-ontology/)
+- [左移的藝術](https://kimkao.dev/zh/writing/the-art-of-shifting-left/)
+- [有序的彈性](https://kimkao.dev/zh/writing/ordered-flexibility/)
 
 謝謝 Augustin、國昭、艦長在週五晚上花時間來聊，也謝謝線上陪我們聊到九點半多的每一位。
