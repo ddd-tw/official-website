@@ -184,7 +184,7 @@ Augustin 的提議更具體：大家聚起來一起找 pattern，各自帶回去
 <div class="post-shorts">
   <a href="https://www.youtube.com/shorts/4QRpq1JS-cg"><img src="/posts/2026-12-pattern-language-ai/short-cobol.jpg" alt="" loading="lazy" /><span>把 COBOL 直譯成 Java？這根本不是人看的 Code！</span></a>
   <a href="https://www.youtube.com/shorts/n7XGKe0mzN0"><img src="/posts/2026-12-pattern-language-ai/short-skill.jpg" alt="" loading="lazy" /><span>業務都在用 AI 寫 Skill，誰還需要開 Ticket 等工程師？</span></a>
-  <a href="https://www.youtube.com/shorts/7tvk59atcSs"><img src="/posts/2026-12-pattern-language-ai/short-regression.jpg" alt="" loading="lazy" /><span>換個模型測試就全掛？AI 時代的 Regression Test</span></a>
+  <a href="https://www.youtube.com/shorts/DWrV57ihNw4"><img src="/posts/2026-12-pattern-language-ai/short-regression.jpg" alt="" loading="lazy" /><span>換個模型測試就全掛？AI 時代的 Regression Test</span></a>
   <a href="https://www.youtube.com/shorts/irRgiKI-efA"><img src="/posts/2026-12-pattern-language-ai/short-shift-left.jpg" alt="" loading="lazy" /><span>左移的藝術</span></a>
   <a href="https://www.youtube.com/shorts/J1yzhW2a4LA"><img src="/posts/2026-12-pattern-language-ai/short-ordered.jpg" alt="" loading="lazy" /><span>有序的彈性：AI 時代，怎麼還能做到 1+1=2？</span></a>
 </div>
